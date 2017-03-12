@@ -158,15 +158,15 @@ SecondActivity中一切从简：
 
 同时，每次[HiBeaver](https://github.com/BryanSharp/hibeaver)进行字节码插桩后还会把修改过、实际使用的字节码保存到build/HiBeaver目录下，以便于查看：
 
-![clipboard.png](/img/bVKu3p)
+![clipboard.png](https://segmentfault.com/img/bVKu3p)
 
 如下图为修改后的MainActivity类：
 
-![clipboard.png](/img/bVKu3r)
+![clipboard.png](https://segmentfault.com/img/bVKu3r)
 
 修改后的小米推送里的某Receiver:
 
-![clipboard.png](/img/bVKu3v)
+![clipboard.png](https://segmentfault.com/img/bVKu3v)
 
 这样，无论是进行节点控制还是研究其运行机制都大大地方便了。
 
@@ -184,5 +184,5 @@ SecondActivity中一切从简：
   [9]: https://segmentfault.com/img/bVKuHK
   [10]: https://segmentfault.com/img/bVKuHL
   [11]: https://segmentfault.com/img/bVKuHP
-  [12]: /img/bVKuHQ
-  [13]: /img/bVKuHS
+  [12]: https://segmentfault.com/img/bVKuHQ
+  [13]: https://segmentfault.com/img/bVKuHS
